@@ -13,20 +13,20 @@ data class Dependency(
     val scm: Scm = Scm()
 ) {
     @Serializable
-    class Spdx(
+    data class Spdx(
         val identifier: String,
         val name: String,
         val url: String
     )
 
     @Serializable
-    class Unknown(
+    data class Unknown(
         val name: String,
         val url: String
     )
 
     @Serializable
-    class Scm(
+    data class Scm(
         val url: String = ""
     )
 }
